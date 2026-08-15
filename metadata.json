@@ -1,0 +1,11 @@
+{
+  "name": "Remix: LaunchVeda OS",
+  "description": "CRM, team task management, client onboarding, project management, chat, calendar, payment, and internal coordination portal for LaunchVeda.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
